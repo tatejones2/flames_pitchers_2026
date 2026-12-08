@@ -1,0 +1,50 @@
+.card {
+  border-top: var(--rule);
+  padding: var(--s-3) 0 var(--s-5);
+  position: relative;
+  background: var(--c-paper);
+  color: var(--c-ink);
+}
+.compact { border-top: 0; padding: var(--s-4); }
+.highlight { border-top: 4px solid var(--c-accent); }
+.past { opacity: 0.55; }
+.head { margin-bottom: var(--s-4); }
+.title { font-size: var(--fs-2xl); font-weight: 900; letter-spacing: -0.03em; line-height: 1; margin-top: var(--s-2); }
+.date { font-size: var(--fs-sm); color: var(--c-grey-600); margin-top: var(--s-1); font-weight: 500; }
+.nextTag, .pastTag {
+  margin-left: var(--s-2);
+  padding: 2px 6px;
+  background: var(--c-accent);
+  color: var(--c-paper);
+}
+.pastTag { background: var(--c-grey-300); color: var(--c-ink); }
+.figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-3);
+  padding-bottom: var(--s-4);
+  border-bottom: var(--rule-light);
+}
+.count { font-size: var(--fs-3xl); color: var(--c-accent); margin-top: var(--s-1); }
+.int { font-size: var(--fs-xl); margin-top: var(--s-2); }
+.sub { font-size: var(--fs-sm); color: var(--c-grey-600); margin-top: var(--s-1); }
+.slash { color: var(--c-grey-300); margin: 0 4px; }
+.mix { padding: var(--s-4) 0; border-bottom: var(--rule-light); }
+.mix > .label { display: block; margin-bottom: var(--s-2); }
+.bar { display: flex; height: 16px; width: 100%; gap: 2px; }
+.seg { display: block; height: 100%; transform-origin: left center; }
+.mixLegend { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); margin-top: var(--s-2); font-size: var(--fs-sm); }
+.mixLegend > div { display: flex; align-items: baseline; gap: 6px; }
+.mixLegend dt { display: flex; align-items: center; gap: 6px; font-weight: 700; }
+.mixLegend dt i { width: 10px; height: 10px; display: inline-block; }
+.mixLegend dd { font-weight: 900; font-size: var(--fs-lg); }
+.choice { display: flex; align-items: baseline; gap: var(--s-3); flex-wrap: wrap; border: 1px dashed var(--c-ink); padding: var(--s-2) var(--s-3); }
+.choiceText { font-weight: 900; font-size: var(--fs-lg); letter-spacing: -0.01em; }
+.emph { display: grid; grid-template-columns: 1fr; gap: var(--s-4); padding-top: var(--s-4); }
+.emph ul { margin-top: var(--s-2); }
+.emph li { font-size: var(--fs-sm); padding: 6px 0 6px 16px; position: relative; border-top: var(--rule-light); }
+.emph li::before { content: ''; position: absolute; left: 0; top: 13px; width: 6px; height: 6px; background: var(--c-accent); }
+@media (min-width: 600px) {
+  .emph { grid-template-columns: 1fr 1fr; }
+  .count { font-size: var(--fs-4xl); }
+}

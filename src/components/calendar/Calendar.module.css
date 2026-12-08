@@ -1,0 +1,72 @@
+/* ---------- Mobile first: vertical list of weeks, one row per day ---------- */
+.grid { border-top: var(--rule); }
+.head { display: none; }
+.week { border-bottom: var(--rule); padding: var(--s-3) 0 var(--s-2); }
+.weekLabel { display: flex; align-items: baseline; gap: var(--s-2); margin-bottom: var(--s-2); }
+.weekNum { font-size: var(--fs-2xl); font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
+.weekNow .weekNum { color: var(--c-accent); }
+.weekRange { font-size: var(--fs-xs); color: var(--c-grey-600); font-weight: 500; margin-left: auto; }
+.days { display: flex; flex-direction: column; }
+.cell { position: relative; border-top: var(--rule-light); transition: opacity 0.2s var(--ease); }
+.link { display: grid; grid-template-columns: 56px 1fr; gap: var(--s-3); padding: 10px 0 10px 10px; min-height: 56px; position: relative; }
+.link:hover { background: var(--c-grey-100); }
+.dateRow { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+.dow { font-size: 10px; font-weight: 700; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--c-grey-600); }
+.dnum { font-size: var(--fs-xl); font-weight: 900; line-height: 1; letter-spacing: -0.02em; }
+.mon { font-size: 10px; color: var(--c-grey-600); text-transform: uppercase; letter-spacing: var(--tracking-caps); }
+.todayLabel {
+  font-size: 9px; font-weight: 700; letter-spacing: var(--tracking-caps); text-transform: uppercase;
+  background: var(--c-accent); color: var(--c-paper); padding: 1px 4px; margin-top: 4px;
+}
+.check {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 16px; height: 16px; background: var(--c-ink); color: var(--c-paper); margin-top: 4px;
+}
+.body { min-width: 0; }
+.throw {
+  display: inline-block;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  padding: 3px 6px;
+  line-height: 1.25;
+}
+.throwOff { background: transparent !important; padding-left: 0; color: var(--c-grey-600) !important; font-weight: 500; }
+.note { font-size: var(--fs-xs); font-weight: 700; color: var(--c-accent); margin-top: 4px; }
+.rx { display: flex; flex-wrap: wrap; gap: 2px var(--s-3); margin-top: 6px; font-size: var(--fs-xs); }
+.rx div { display: flex; gap: 4px; }
+.rx dt { color: var(--c-grey-600); font-weight: 700; text-transform: uppercase; font-size: 10px; letter-spacing: var(--tracking-caps); padding-top: 1px; }
+.rx dd { font-feature-settings: "tnum"; font-weight: 500; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+.today .link { background: #fff7f7; }
+.todayBar { position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--c-accent); transform-origin: top; }
+
+/* ---------- Tablet and up: 7-column grid ---------- */
+@media (min-width: 768px) {
+  .head, .week { display: grid; grid-template-columns: 64px repeat(7, minmax(0, 1fr)); }
+  .head { border-bottom: var(--rule); padding: var(--s-2) 0; }
+  .head .label { padding-left: 8px; }
+  .week { padding: 0; }
+  .weekLabel { flex-direction: column; gap: 2px; padding: var(--s-2) var(--s-2) 0 0; margin: 0; }
+  .weekRange { margin-left: 0; font-size: 10px; line-height: 1.2; }
+  .days { display: contents; }
+  .cell { border-top: 0; border-left: var(--rule-light); }
+  .link { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-2) var(--s-2) var(--s-3); min-height: 180px; height: 100%; }
+  .dateRow { flex-direction: row; align-items: baseline; gap: 4px; flex-wrap: wrap; }
+  .dow, .mon { display: none; }
+  .dnum { font-size: var(--fs-lg); }
+  .todayLabel, .check { margin-top: 0; margin-left: auto; }
+  .throw { display: block; font-size: var(--fs-xs); }
+  .rx { flex-direction: column; gap: 1px; }
+  .rx dd { font-size: 11px; }
+  .tags { margin-top: auto; padding-top: var(--s-2); }
+}
+@media (min-width: 1100px) {
+  .throw { font-size: var(--fs-sm); }
+  .link { min-height: 200px; }
+}
+
+/* ---------- Legend + filters ---------- */
+.legend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-3) var(--s-6); border-top: var(--rule); padding-top: var(--s-3); }
+.legend ul { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-4); }
+.legend li { display: flex; align-items: center; gap: 6px; font-size: var(--fs-xs); font-weight: 500; }
+.sw { width: 14px; height: 14px; display: inline-block; }

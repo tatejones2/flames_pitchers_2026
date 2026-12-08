@@ -1,0 +1,9 @@
+.footer { margin-top: var(--s-8); padding-bottom: calc(var(--tabbar-h) + var(--s-5) + env(safe-area-inset-bottom)); }
+.inner {
+  border-top: var(--rule);
+  padding-top: var(--s-3);
+  display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); justify-content: space-between;
+}
+@media (min-width: 900px) {
+  .footer { padding-bottom: var(--s-6); }
+}

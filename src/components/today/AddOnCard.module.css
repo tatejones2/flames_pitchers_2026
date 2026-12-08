@@ -1,0 +1,17 @@
+.card { padding-top: var(--s-3); border-top: 4px solid var(--c-ink); }
+.empty { border-top-color: var(--c-grey-300); }
+.top { display: flex; justify-content: space-between; align-items: center; min-height: 20px; }
+.num { color: var(--c-ink); }
+.title {
+  font-size: var(--fs-xl);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin: var(--s-3) 0 var(--s-3);
+}
+.title small { display: block; font-size: var(--fs-sm); font-weight: 500; color: var(--c-grey-600); letter-spacing: 0; margin-top: 4px; }
+.none { font-size: var(--fs-xl); font-weight: 700; color: var(--c-grey-300); letter-spacing: -0.02em; margin-top: var(--s-3); }
+.foot { display: flex; justify-content: space-between; align-items: center; border-top: var(--rule); margin-top: 0; }
+.foot a { font-size: var(--fs-xs); font-weight: 700; letter-spacing: var(--tracking-caps); text-transform: uppercase; min-height: 44px; display: inline-flex; align-items: center; }
+.foot a:hover { color: var(--c-accent); }
+.done .title { text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: var(--c-accent); }

@@ -1,0 +1,19 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+  border-radius: 0;
+}
+.armCare { background: var(--c-accent); color: var(--c-paper); }
+.drill { background: var(--c-ink); color: var(--c-paper); }
+.medBall { background: var(--c-sky); color: var(--c-ink); }
+.tool { border: 1px solid var(--c-ink); color: var(--c-ink); background: var(--c-paper); }
+.accent { background: var(--c-accent); color: var(--c-paper); }
+.outline { border: 1px solid currentColor; }

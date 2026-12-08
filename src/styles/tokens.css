@@ -1,0 +1,43 @@
+:root {
+  /* color */
+  --c-ink: #0A0A0A;
+  --c-paper: #FFFFFF;
+  --c-grey-100: #F2F2F2;
+  --c-grey-300: #CFCFCF;
+  --c-grey-600: #6B6B6B;
+  --c-accent: #D7262E;      /* Swiss red: today, bullpens, primary */
+  --c-navy: #0C2340;        /* long toss days */
+  --c-sky: #4FB3E8;         /* other throwing days */
+  --c-stone: #8A94A0;       /* no-throwing days */
+
+  /* type */
+  --font: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --fs-xs: 12px;  --fs-sm: 14px;  --fs-md: 16px;  --fs-lg: 20px;
+  --fs-xl: 28px;  --fs-2xl: 40px; --fs-3xl: 64px; --fs-4xl: 96px; --fs-5xl: 144px;
+  --lh-tight: 0.92; --lh-body: 1.45;
+  --tracking-caps: 0.08em;
+
+  /* space (8px base) */
+  --s-1: 4px; --s-2: 8px; --s-3: 16px; --s-4: 24px; --s-5: 32px; --s-6: 48px; --s-7: 64px; --s-8: 96px;
+
+  --rule: 1px solid var(--c-ink);
+  --rule-light: 1px solid var(--c-grey-300);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* grid */
+  --max-w: 1280px;
+  --gutter: 24px;
+  --margin: 20px;
+  --header-h: 56px;
+  --tabbar-h: 64px;
+}
+
+@media (min-width: 768px) {
+  :root { --margin: 32px; }
+}
+@media (min-width: 1200px) {
+  :root { --margin: 64px; }
+}
+@media (max-width: 767px) {
+  :root { --gutter: 16px; }
+}

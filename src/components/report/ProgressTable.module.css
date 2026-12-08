@@ -1,0 +1,28 @@
+.table { border-top: var(--rule); }
+.headRow { display: none; }
+.row { display: grid; grid-template-columns: 1fr; gap: var(--s-2); padding: var(--s-4) 0; border-bottom: var(--rule-light); }
+.obj { font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.01em; line-height: 1.15; }
+.cell { font-size: var(--fs-sm); }
+.mobLabel { display: inline-block; width: 72px; font-size: 10px; font-weight: 700; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--c-grey-600); }
+.targetText { font-weight: 700; }
+.measure { display: inline-block; border: 1px solid var(--c-ink); padding: 1px 6px; font-size: var(--fs-xs); font-weight: 700; }
+.metrics { display: grid; grid-template-columns: 1fr; gap: var(--s-3) var(--gutter); margin-top: var(--s-3); }
+.metric { min-width: 0; }
+.mHead { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-2); font-size: var(--fs-xs); }
+.mLabel { font-weight: 700; text-transform: uppercase; letter-spacing: var(--tracking-caps); }
+.mDelta { font-weight: 900; color: var(--c-accent); }
+.mDelta span { color: var(--c-grey-600); font-weight: 500; }
+.track { position: relative; height: 14px; margin: 6px 0 4px; }
+.track::before { content: ''; position: absolute; left: 0; right: 0; top: 6px; height: 1px; background: var(--c-grey-300); }
+.base { position: absolute; left: 0; top: 2px; width: 10px; height: 10px; border: 1.5px solid var(--c-ink); background: var(--c-paper); z-index: 1; }
+.seg { position: absolute; left: 5px; right: 5px; top: 5px; height: 3px; background: var(--c-accent); transform-origin: left center; }
+.target { position: absolute; right: 0; top: 2px; width: 10px; height: 10px; background: var(--c-accent); }
+.ends { display: flex; justify-content: space-between; gap: var(--s-2); font-size: var(--fs-xs); color: var(--c-grey-600); }
+.tgt { color: var(--c-ink); font-weight: 700; }
+.lower { font-size: 10px; text-transform: uppercase; letter-spacing: var(--tracking-caps); }
+@media (min-width: 900px) {
+  .headRow, .row { display: grid; grid-template-columns: 3fr 4fr 4fr 2fr; gap: var(--s-2) var(--gutter); }
+  .headRow { padding: var(--s-2) 0; border-bottom: var(--rule); font-size: 10px; font-weight: 700; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--c-grey-600); }
+  .mobLabel { display: none; }
+  .metrics { grid-column: 2 / span 2; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

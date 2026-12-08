@@ -1,0 +1,48 @@
+.root { padding: var(--s-3) 0 var(--s-3); }
+.row { display: flex; align-items: center; gap: var(--s-1); }
+.arrow {
+  width: 44px; height: 44px; flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: var(--rule);
+  transition: background 0.12s var(--ease), color 0.12s var(--ease);
+}
+.arrow:hover { background: var(--c-ink); color: var(--c-paper); }
+.arrow:active { transform: scale(0.96); }
+.dateWrap { position: relative; flex: 1 1 auto; min-width: 0; height: 44px; display: flex; align-items: center; cursor: pointer; padding: 0 var(--s-2); }
+.date {
+  font-weight: 900;
+  font-size: var(--fs-md);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-feature-settings: "tnum";
+  border-bottom: 2px solid transparent;
+}
+.dateWrap:hover .date { border-bottom-color: var(--c-ink); }
+.dow { text-transform: uppercase; }
+.year { display: none; }
+@media (min-width: 420px) { .year { display: inline; } }
+.dot { margin: 0 6px; color: var(--c-accent); }
+.input {
+  position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; cursor: pointer;
+}
+.input::-webkit-calendar-picker-indicator { position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; }
+.today {
+  flex: none;
+  height: 44px;
+  padding: 0 14px;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  border: var(--rule);
+}
+.todayOn { color: var(--c-grey-600); border-color: var(--c-grey-300); cursor: default; }
+.todayAway { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-paper); }
+.todayAway:hover { background: var(--c-ink); border-color: var(--c-ink); }
+.meta { margin-top: var(--s-2); }
+@media (min-width: 600px) {
+  .date { font-size: var(--fs-xl); letter-spacing: -0.01em; }
+  .row { gap: var(--s-2); }
+}
