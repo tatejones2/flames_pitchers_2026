@@ -58,7 +58,8 @@ export function StrikeChart({ points, standard }: { points: StrikeByOuting[]; st
           strokeWidth="1.5"
           strokeDasharray="6 5"
         />
-        <text x={pad.l} y={y(standard) - 6} textAnchor="start" className={s.chartStd}>
+        <line x1={W - pad.r - 190} x2={W - pad.r - 162} y1={10} y2={10} stroke="var(--c-accent)" strokeWidth="1.5" strokeDasharray="6 5" />
+        <text x={W - pad.r} y={14} textAnchor="end" className={s.chartStd}>
           Staff standard {standard}%
         </text>
       </svg>

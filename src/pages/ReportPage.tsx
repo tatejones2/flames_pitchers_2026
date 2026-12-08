@@ -23,7 +23,7 @@ export default function ReportPage() {
   return (
     <Page>
       {/* 1. Header block */}
-      <Reveal className={r.head}>
+      <Reveal className={`band ${r.head}`}>
         <span className="label">Individual Pitcher Report · {player.season}</span>
         <h1 className={`hero-num ${r.name}`}>{player.name.toUpperCase()}</h1>
         <p className={r.bio}>
@@ -47,7 +47,7 @@ export default function ReportPage() {
               <dt>Arsenal</dt>
               <dd className={r.arsenal}>
                 {rep.summary.arsenal.map((p) => (
-                  <span key={p} style={{ color: PITCH_COLORS[p] }}>{p}</span>
+                  <span key={p} className={r.pitchChip} style={{ borderColor: PITCH_COLORS[p] === 'var(--c-navy)' || PITCH_COLORS[p] === 'var(--c-ink)' ? 'var(--c-paper)' : PITCH_COLORS[p] }}>{p}</span>
                 ))}
               </dd>
             </div>

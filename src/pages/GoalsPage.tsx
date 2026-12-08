@@ -62,7 +62,7 @@ export default function GoalsPage() {
 
   return (
     <Page>
-      <Reveal className={s.intro}>
+      <Reveal className={`band ${s.intro}`}>
         <span className={`label ${s.kicker}`}>{player.name} · {player.season}</span>
         <h1 className={`hero-num ${s.title}`}>Goals</h1>
       </Reveal>

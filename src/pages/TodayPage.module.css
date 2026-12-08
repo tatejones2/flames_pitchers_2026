@@ -22,6 +22,7 @@
 .completeLinks a { font-size: var(--fs-lg); font-weight: 700; border-bottom: 2px solid var(--c-ink); min-height: 44px; display: inline-flex; align-items: center; }
 .completeLinks a:hover { color: var(--c-accent); border-color: var(--c-accent); }
 .focus { display: grid; grid-template-columns: 1fr; gap: var(--s-5) var(--gutter); }
+.cue { background: var(--c-navy); color: var(--c-paper); padding: var(--s-4); align-self: start; }
 .cue {
   font-size: clamp(28px, 6vw, var(--fs-2xl));
   font-weight: 900;

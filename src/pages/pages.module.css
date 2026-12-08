@@ -1,7 +1,10 @@
 /* Shared layout for secondary pages */
-.intro { padding: var(--s-6) 0 var(--s-6); }
+.intro { margin-bottom: var(--s-6); padding: var(--s-6) 0 var(--s-6); }
 .kicker { display: block; }
 .title { font-size: clamp(52px, 13vw, var(--fs-5xl)); margin-top: var(--s-2); }
+.title::after { content: "."; color: var(--c-accent); }
+.intro .lede { color: rgba(255,255,255,0.86); }
+.intro :global(.bullets) li, .intro ul li { border-top-color: rgba(255,255,255,0.18); }
 .lede { margin-top: var(--s-4); font-size: var(--fs-lg); font-weight: 500; max-width: 46ch; line-height: 1.35; }
 .section { margin-top: var(--s-7); }
 .section:first-of-type { margin-top: 0; }

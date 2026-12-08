@@ -34,7 +34,7 @@ export default function CalendarPage() {
 
   return (
     <Page>
-      <Reveal className={s.intro}>
+      <Reveal className={`band ${s.intro}`}>
         <p className="label">{player.program.title}</p>
         <h1 className={`hero-num ${s.title}`}>Calendar</h1>
         <p className={s.sub}>

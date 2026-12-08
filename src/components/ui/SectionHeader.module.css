@@ -1,5 +1,5 @@
 .root {
-  border-top: var(--rule);
+  border-top: 2px solid var(--c-navy);
   padding-top: var(--s-3);
   margin-bottom: var(--s-5);
   display: grid;
@@ -9,12 +9,13 @@
 }
 .label { grid-column: span 12; }
 .main { grid-column: span 12; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s-3); }
-.num { color: var(--c-ink); }
+.num { color: var(--c-accent); }
 .title {
   font-size: var(--fs-xl);
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.05;
+  color: var(--c-navy);
 }
 .md .title { font-size: var(--fs-lg); }
 .aside { font-size: var(--fs-sm); color: var(--c-grey-600); }

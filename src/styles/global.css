@@ -75,3 +75,13 @@ table { border-collapse: collapse; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* full-bleed colored band behind a block, without breaking the grid */
+.band {
+  position: relative;
+  color: var(--c-paper);
+  background: var(--c-navy);
+  box-shadow: 0 0 0 100vmax var(--c-navy);
+  clip-path: inset(0 -100vmax);
+}
+.band .label { color: rgba(255, 255, 255, 0.62); }

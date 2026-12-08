@@ -15,7 +15,7 @@ interface Props {
   accent?: string;
 }
 
-export function RoutineBlock({ index, title, subtitle, routine, dates, playerId, numbered, accent = 'var(--c-ink)' }: Props) {
+export function RoutineBlock({ index, title, subtitle, routine, dates, playerId, numbered, accent = 'var(--c-navy)' }: Props) {
   return (
     <article className={s.block} style={{ borderTopColor: accent }}>
       <p className={`num ${s.idx}`}>{index}</p>

@@ -12,7 +12,7 @@ export default function MedBallPage() {
   const lib = getLibrary(player).medBall;
   return (
     <Page>
-      <Reveal className={s.intro}>
+      <Reveal className={`band ${s.intro}`}>
         <span className={`label ${s.kicker}`}>Program library</span>
         <h1 className={`hero-num ${s.title}`}>Med Ball</h1>
         <p className={s.lede}>{MED_BALL_INTRO}</p>

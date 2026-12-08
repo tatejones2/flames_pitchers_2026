@@ -1,9 +1,9 @@
 /* ---------- Mobile first: vertical list of weeks, one row per day ---------- */
-.grid { border-top: var(--rule); }
+.grid { border-top: 2px solid var(--c-navy); }
 .head { display: none; }
 .week { border-bottom: var(--rule); padding: var(--s-3) 0 var(--s-2); }
 .weekLabel { display: flex; align-items: baseline; gap: var(--s-2); margin-bottom: var(--s-2); }
-.weekNum { font-size: var(--fs-2xl); font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
+.weekNum { font-size: var(--fs-2xl); font-weight: 900; letter-spacing: -0.03em; line-height: 1; color: var(--c-navy); }
 .weekNow .weekNum { color: var(--c-accent); }
 .weekRange { font-size: var(--fs-xs); color: var(--c-grey-600); font-weight: 500; margin-left: auto; }
 .days { display: flex; flex-direction: column; }
@@ -43,8 +43,8 @@
 /* ---------- Tablet and up: 7-column grid ---------- */
 @media (min-width: 768px) {
   .head, .week { display: grid; grid-template-columns: 64px repeat(7, minmax(0, 1fr)); }
-  .head { border-bottom: var(--rule); padding: var(--s-2) 0; }
-  .head .label { padding-left: 8px; }
+  .head { background: var(--c-navy); padding: var(--s-2) 0; }
+  .head .label { padding-left: 8px; color: var(--c-paper); }
   .week { padding: 0; }
   .weekLabel { flex-direction: column; gap: 2px; padding: var(--s-2) var(--s-2) 0 0; margin: 0; }
   .weekRange { margin-left: 0; font-size: 10px; line-height: 1.2; }

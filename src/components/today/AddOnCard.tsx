@@ -22,7 +22,7 @@ interface Props {
 export function AddOnCard({ num, label, tag, routine, heading, playerId, date, block, link }: Props) {
   const [done, setDone] = useDone(playerId, date, block);
   return (
-    <section className={`${s.card} ${!routine ? s.empty : ''} ${done ? s.done : ''}`} aria-label={label}>
+    <section className={`${s.card} ${!routine ? s.empty : ''} ${done ? s.done : ''}`} data-kind={tag} aria-label={label}>
       <div className={s.top}>
         <span className="label">
           <span className={s.num}>{num} /</span> {label}
