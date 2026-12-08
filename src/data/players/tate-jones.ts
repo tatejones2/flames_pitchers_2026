@@ -164,11 +164,11 @@ const tateJones: Player = {
     summary: { outings: 9, ip: '18.1', pitches: 287, arsenal: ['FB', 'SI', 'SL', 'CH'] },
 
     snapshot: [
-      { stat: 'Strike %', value: '64.1%', delta: '+1.1 pts vs standard', staff: '63%', ncaa: '60.6%' },
-      { stat: 'WHIP', value: '1.47', delta: '−0.14 vs NCAA', staff: '–', ncaa: '1.61' },
-      { stat: 'K/9', value: '3.93', delta: '−5.1 vs standard', staff: '9.0', ncaa: '8.28' },
-      { stat: 'BB/9', value: '3.93', delta: '+0.9 vs standard', staff: '3.0', ncaa: '4.73' },
-      { stat: 'P/IP', value: '15.7', delta: '+0.7 vs standard', staff: '15.0', ncaa: '17.7' },
+      { stat: 'Strike %', value: '64.1%', delta: '+1.1 pts vs standard', good: true, staff: '63%', ncaa: '60.6%' },
+      { stat: 'WHIP', value: '1.47', delta: '−0.14 vs NCAA', good: true, staff: '–', ncaa: '1.61' },
+      { stat: 'K/9', value: '3.93', delta: '−5.1 vs standard', good: false, staff: '9.0', ncaa: '8.28' },
+      { stat: 'BB/9', value: '3.93', delta: '+0.9 vs standard', good: false, staff: '3.0', ncaa: '4.73' },
+      { stat: 'P/IP', value: '15.7', delta: '+0.7 vs standard', good: false, staff: '15.0', ncaa: '17.7' },
     ],
 
     strikeByOuting: {

@@ -70,6 +70,14 @@ export const TOOL_GUIDE: Record<DrillTool, ToolGuide> = {
       'Use that mobility, stability and strength to widen your stride and range of motion with maximum speed and explosion',
     ],
   },
+  NF: {
+    code: 'NF', name: 'NewtForce',
+    drills: ['Kikuchi', 'Darvish', 'Step Back'],
+    notes: [
+      'Unweighting: get your hips and body weight off the rubber fast, most efficiently done by moving the balance leg off the ground as fast as possible',
+      'Drop: move mass down the mound without controlling and catching it; it has to happen with a drift, moving toward the ground and the plate at the same time',
+    ],
+  },
   VPX: {
     code: 'VPX', name: 'VPX',
     drills: ['Tip Toe Drop', 'Slider to VS', 'Chair Load', 'Elevated Drop'],
@@ -81,4 +89,4 @@ export const TOOL_GUIDE: Record<DrillTool, ToolGuide> = {
   },
 };
 
-export const TOOL_ORDER: DrillTool[] = ['CVB', 'MB', 'WB', 'EXT', 'VPX'];
+export const TOOL_ORDER: DrillTool[] = ['CVB', 'MB', 'WB', 'NF', 'EXT', 'VPX'];

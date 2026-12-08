@@ -9,9 +9,12 @@ export const THROW_COLORS: Record<ThrowType, { bg: string; fg: string; sub: stri
   event: { bg: 'var(--c-ink)', fg: 'var(--c-paper)', sub: 'rgba(255,255,255,0.6)' },
 };
 
+/** Pitch colors follow the packet's arsenal cards. */
 export const PITCH_COLORS: Record<string, string> = {
-  FB: 'var(--c-ink)',
-  SI: 'var(--c-accent)',
-  SL: 'var(--c-navy)',
-  CH: 'var(--c-sky)',
+  FB: 'var(--c-accent)',
+  SI: 'var(--c-navy)',
+  SL: 'var(--c-ink)',
+  CT: 'var(--c-sky)',
+  CB: 'var(--c-green)',
+  CH: 'var(--c-gold)',
 };

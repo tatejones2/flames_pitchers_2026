@@ -12,7 +12,9 @@ export function StatTable({ rows }: { rows: SnapshotStat[] }) {
           <p className={`hero-num ${s.snapVal}`}>
             <CountUp value={r.value} />
           </p>
-          {r.delta && <p className={s.snapDelta}>{r.delta}</p>}
+          {r.delta && (
+            <p className={`${s.snapDelta} ${r.good === true ? s.good : r.good === false ? s.bad : ''}`}>{r.delta}</p>
+          )}
           <dl className={s.snapCmp}>
             <div>
               <dt>Staff std</dt>

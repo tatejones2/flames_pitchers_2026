@@ -24,7 +24,7 @@ export interface ScheduleDay {
   medBall?: MedBallId;
 }
 
-export type DrillTool = 'CVB' | 'MB' | 'WB' | 'EXT' | 'VPX';
+export type DrillTool = 'CVB' | 'MB' | 'WB' | 'EXT' | 'VPX' | 'NF';
 
 export interface Exercise {
   name: string;
@@ -60,6 +60,8 @@ export interface SnapshotStat {
   stat: string;
   value: string;
   delta?: string;
+  /** true = the delta is a good sign (green), false = needs work (red) */
+  good?: boolean;
   staff?: string;
   ncaa?: string;
 }

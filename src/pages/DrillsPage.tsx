@@ -13,6 +13,9 @@ export default function DrillsPage() {
   const player = usePlayer();
   const sets = getLibrary(player).drills;
   const emphasis = player.report?.building?.drillEmphasis ?? [];
+  const allDrills = Object.values(sets).flatMap((set) => set.exercises);
+  const drillsFor = (code: string) => [...new Set(allDrills.filter((e) => e.tool === code).map((e) => e.name))];
+  const tools = TOOL_ORDER.filter((code) => drillsFor(code).length > 0);
 
   return (
     <Page>
@@ -69,7 +72,7 @@ export default function DrillsPage() {
       <Reveal as="section" className={`${s.section} band-tint zone`}>
         <SectionHeader num="02" kicker="Tool guide" title="Tools" />
         <div className={d.tools}>
-          {TOOL_ORDER.map((code) => {
+          {tools.map((code) => {
             const t = TOOL_GUIDE[code];
             return (
               <article key={code} id={`tool-${code}`} className={d.toolRow}>
@@ -79,7 +82,7 @@ export default function DrillsPage() {
                 </div>
                 <div>
                   <p className="label">Drills</p>
-                  <p className={d.drillNames}>{t.drills.join(' · ')}</p>
+                  <p className={d.drillNames}>{drillsFor(code).join(' · ')}</p>
                 </div>
                 <ul className={s.bullets}>
                   {t.notes.map((n) => (

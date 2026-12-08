@@ -85,3 +85,5 @@
 .prioItem { font-weight: 700; font-size: var(--fs-md); }
 .prioText { font-size: var(--fs-sm); color: var(--c-grey-600); margin-top: 2px; }
 @media (min-width: 1100px) { .tiles6 .tileVal { font-size: clamp(36px, 3.4vw, 52px); } }
+.good { color: var(--c-green); }
+.bad { color: var(--c-accent); }

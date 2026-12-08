@@ -9,6 +9,8 @@
   --c-navy: #0C2340;        /* long toss days */
   --c-sky: #4FB3E8;         /* other throwing days */
   --c-stone: #8A94A0;       /* no-throwing days */
+  --c-green: #4CAF78;       /* curveball, good deltas */
+  --c-gold: #D9A441;        /* changeup */
   --c-navy-800: #16325A;    /* raised navy surfaces */
   --c-accent-tint: #FCEBEC;
   --c-navy-tint: #E8EDF4;
