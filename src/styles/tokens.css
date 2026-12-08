@@ -13,6 +13,9 @@
   --c-accent-tint: #FCEBEC;
   --c-navy-tint: #E8EDF4;
   --c-sky-tint: #E5F3FB;
+  --c-bg: #EAEFF5;          /* page background */
+  --c-band-tint: #D9E2ED;   /* light navy band */
+  --c-band-sky: #D3EBF8;    /* light sky band */
 
   /* type */
   --font: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;

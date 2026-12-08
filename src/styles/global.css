@@ -7,7 +7,7 @@ body {
   font-size: var(--fs-md);
   line-height: var(--lh-body);
   color: var(--c-ink);
-  background: var(--c-paper);
+  background: var(--c-bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-feature-settings: "ss01", "cv11";
@@ -85,3 +85,11 @@ table { border-collapse: collapse; }
   clip-path: inset(0 -100vmax);
 }
 .band .label { color: rgba(255, 255, 255, 0.62); }
+
+.band-tint, .band-sky { position: relative; clip-path: inset(0 -100vmax); }
+.band-tint { background: var(--c-band-tint); box-shadow: 0 0 0 100vmax var(--c-band-tint); }
+.band-sky { background: var(--c-band-sky); box-shadow: 0 0 0 100vmax var(--c-band-sky); }
+.zone { margin-top: var(--s-6) !important; padding-top: var(--s-6); padding-bottom: var(--s-6); }
+.zone + .zone { margin-top: 0 !important; }
+/* section header + text colors flip inside navy bands */
+.band { --title-color: var(--c-paper); --rule-color: rgba(255,255,255,0.35); --muted: rgba(255,255,255,0.65); }

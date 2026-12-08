@@ -2,7 +2,7 @@
 .card[data-kind="armCare"] { border-top-color: var(--c-accent); background: var(--c-accent-tint); }
 .card[data-kind="drill"] { border-top-color: var(--c-navy); background: var(--c-navy-tint); }
 .card[data-kind="medBall"] { border-top-color: var(--c-sky); background: var(--c-sky-tint); }
-.card.empty { border-top-color: var(--c-grey-300); background: var(--c-grey-100); padding-bottom: var(--s-3); }
+.card.empty { border-top-color: var(--c-stone); background: var(--c-paper); padding-bottom: var(--s-3); }
 .card :global(ol) li:not(:first-child) { border-top-color: rgba(10,10,10,0.1); }
 .top { display: flex; justify-content: space-between; align-items: center; min-height: 20px; }
 .num { color: var(--c-ink); }

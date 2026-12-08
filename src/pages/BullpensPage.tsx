@@ -34,7 +34,7 @@ export default function BullpensPage() {
       </Reveal>
 
       {prePens.length > 0 && (
-        <Reveal as="section" className={s.section}>
+        <Reveal as="section" className={`${s.section} band-sky zone`}>
           <SectionHeader num="00" kicker="Pre-pen" title="Before the first pen" />
           {prePens.map((d) => (
             <Link key={d.date} to={`/${player.id}/today?date=${d.date}`} className={b.pre}>

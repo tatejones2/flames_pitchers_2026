@@ -72,7 +72,7 @@ export default function ReportPage() {
 
       {/* 3. Stat profile */}
       {rep?.statProfile && (
-        <Reveal as="section" className={s.section}>
+        <Reveal as="section" className={`${s.section} band-tint zone`}>
           <SectionHeader num={num()} kicker="Stat profile" title="Detailed stat profile" />
           {rep.statProfile.groups.map((g) => (
             <div key={g.title} className={r.group}>
@@ -135,7 +135,7 @@ export default function ReportPage() {
 
       {/* 5. Arsenal */}
       {rep?.arsenal && (
-        <Reveal as="section" className={s.section}>
+        <Reveal as="section" className={`${s.section} band-sky zone`}>
           <SectionHeader num={num()} kicker="Arsenal" title="Arsenal + pitch shapes" />
           <div className={rs.pitches}>
             {rep.arsenal.map((p) => (
@@ -213,7 +213,7 @@ export default function ReportPage() {
 
       {/* 7. Mound force */}
       {rep?.moundForce && (
-        <Reveal as="section" className={s.section}>
+        <Reveal as="section" className={`${s.section} band-tint zone`}>
           <SectionHeader num={num()} kicker="Mound force" title="Mound force profile" />
           <p className="footnote">{rep.moundForce.source}</p>
           <div className={r.forceTop}>
@@ -254,7 +254,7 @@ export default function ReportPage() {
 
       {/* 8. Building */}
       {rep?.building && (
-        <Reveal as="section" className={s.section}>
+        <Reveal as="section" className={`${s.section} band-sky zone`}>
           <SectionHeader num={num()} kicker="Development" title="What we are building" />
           <div className={s.cols3}>
             <PriorityList title="Keep" kicker="Protect effective traits" items={rep.building.keep} tone="ink" />

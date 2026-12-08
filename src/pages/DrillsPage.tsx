@@ -66,7 +66,7 @@ export default function DrillsPage() {
         </div>
       </Reveal>
 
-      <Reveal as="section" className={s.section}>
+      <Reveal as="section" className={`${s.section} band-tint zone`}>
         <SectionHeader num="02" kicker="Tool guide" title="Tools" />
         <div className={d.tools}>
           {TOOL_ORDER.map((code) => {

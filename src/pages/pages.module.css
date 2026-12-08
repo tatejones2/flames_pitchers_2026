@@ -20,7 +20,8 @@
 .bullets li { padding: 8px 0 8px 18px; position: relative; border-top: var(--rule-light); font-size: var(--fs-md); }
 .bullets li::before { content: ''; position: absolute; left: 0; top: 16px; width: 8px; height: 2px; background: var(--c-accent); }
 .plainList { columns: 1; column-gap: var(--gutter); }
-.plainList li { font-size: var(--fs-sm); padding: 6px 0; border-top: var(--rule-light); break-inside: avoid; }
+.plainList li { font-size: var(--fs-sm); padding: 6px 0; border-top: 1px solid rgba(10,10,10,0.12); break-inside: avoid; }
+.refBox { background: var(--c-paper); padding: var(--s-3) var(--s-3) var(--s-4); border-top: 6px solid var(--c-navy); }
 @media (min-width: 700px) { .plainList { columns: 2; } }
 .refTitle { font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.01em; margin-bottom: var(--s-3); }
 .note { font-size: var(--fs-sm); color: var(--c-grey-600); margin-top: var(--s-3); font-style: italic; }

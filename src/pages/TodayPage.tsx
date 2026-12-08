@@ -184,14 +184,14 @@ export default function TodayPage() {
 
         {status !== 'after' && (
           <>
-            <Reveal className={s.block} as="section">
+            <Reveal className={`${s.block} band zone`} as="section">
               <SectionHeader num="05" kicker="Coming up" title="Next 6 days" size="md" />
               <div data-noswipe>
                 <UpcomingStrip days={upcoming(player, status === 'before' ? shiftISO(player.program.start, -1) : date, 6)} />
               </div>
             </Reveal>
 
-            <Reveal className={s.block} as="section">
+            <Reveal className={`${s.block} band-sky zone`} as="section">
               <SectionHeader
                 num="06"
                 kicker="Program"
@@ -205,7 +205,7 @@ export default function TodayPage() {
         )}
 
         {cues.length > 0 && (
-          <Reveal className={s.block} as="section">
+          <Reveal className={`${s.block} band-tint zone`} as="section">
             <SectionHeader num={status === 'after' ? '01' : '07'} kicker="Focus" title="Today’s cue" size="md" />
             <div className={s.focus}>
               <p className={s.cue}>

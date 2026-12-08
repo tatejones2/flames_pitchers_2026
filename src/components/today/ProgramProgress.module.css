@@ -1,5 +1,5 @@
 .root { padding-top: var(--s-2); }
-.track { position: relative; height: 10px; border-bottom: var(--rule); }
+.track { position: relative; height: 10px; border-bottom: 2px solid var(--c-navy); }
 .fill { position: absolute; left: 0; bottom: -1px; height: 4px; background: var(--c-accent); }
 .tick { position: absolute; bottom: -1px; width: 1px; height: 10px; background: var(--c-ink); transform: translateX(-0.5px); }
 .weeks { display: grid; grid-template-columns: repeat(8, 1fr); margin-top: 6px; }

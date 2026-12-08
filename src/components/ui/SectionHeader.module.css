@@ -1,5 +1,5 @@
 .root {
-  border-top: 2px solid var(--c-navy);
+  border-top: 2px solid var(--rule-color, var(--c-navy));
   padding-top: var(--s-3);
   margin-bottom: var(--s-5);
   display: grid;
@@ -15,10 +15,10 @@
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.05;
-  color: var(--c-navy);
+  color: var(--title-color, var(--c-navy));
 }
 .md .title { font-size: var(--fs-lg); }
-.aside { font-size: var(--fs-sm); color: var(--c-grey-600); }
+.aside { font-size: var(--fs-sm); color: var(--muted, var(--c-grey-600)); }
 @media (min-width: 900px) {
   .label { grid-column: span 3; padding-top: 10px; }
   .main { grid-column: span 9; }

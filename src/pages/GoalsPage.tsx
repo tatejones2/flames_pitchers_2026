@@ -75,7 +75,7 @@ export default function GoalsPage() {
       )}
 
       {rep?.goals && rep.goals.length > 0 && (
-        <Reveal as="section" className={s.section}>
+        <Reveal as="section" className={`${s.section} band-sky zone`}>
           <SectionHeader num={num()} kicker="Personal" title="Offseason personal goals" />
           <ol className={g.goals}>
             {rep.goals.map((goal, i) => (
@@ -88,7 +88,7 @@ export default function GoalsPage() {
         </Reveal>
       )}
 
-      <Reveal as="section" className={s.section}>
+      <Reveal as="section" className={`${s.section} band-tint zone`}>
         <SectionHeader num={num()} kicker="Team" title="Season team goals" />
         <ol className={g.team}>
           {TEAM_GOALS.map((t, i) => (
@@ -100,7 +100,7 @@ export default function GoalsPage() {
         </ol>
       </Reveal>
 
-      <Reveal as="section" className={s.section}>
+      <Reveal as="section" className={`${s.section} band zone`}>
         <SectionHeader num={num()} kicker="The destination" title="Road to Omaha" />
         <RoadToOmaha />
       </Reveal>

@@ -6,7 +6,7 @@
   border: var(--rule);
   transition: background 0.12s var(--ease), color 0.12s var(--ease);
 }
-.arrow { border-color: var(--c-navy); color: var(--c-navy); }
+.arrow { border-color: var(--c-navy); color: var(--c-navy); background: var(--c-paper); }
 .arrow:hover { background: var(--c-navy); color: var(--c-paper); }
 .arrow:active { transform: scale(0.96); }
 .dateWrap { position: relative; flex: 1 1 auto; min-width: 0; height: 44px; display: flex; align-items: center; cursor: pointer; padding: 0 var(--s-2); }
@@ -40,7 +40,7 @@
   text-transform: uppercase;
   border: var(--rule);
 }
-.todayOn { color: var(--c-grey-600); border-color: var(--c-grey-300); cursor: default; }
+.todayOn { color: var(--c-grey-600); border-color: var(--c-grey-300); background: var(--c-paper); cursor: default; }
 .todayAway { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-paper); }
 .todayAway:hover { background: var(--c-ink); border-color: var(--c-ink); }
 .meta { margin-top: var(--s-2); }

@@ -1,4 +1,4 @@
-.block { border-top: 4px solid var(--c-ink); padding-top: var(--s-3); }
+.block { border-top: 6px solid var(--c-ink); background: var(--c-paper); padding: var(--s-3) var(--s-3) var(--s-4); }
 .idx { color: var(--c-navy); font-size: var(--fs-3xl); font-weight: 900; letter-spacing: -0.04em; line-height: 0.9; }
 .title { font-size: var(--fs-xl); font-weight: 900; letter-spacing: -0.02em; line-height: 1.05; margin-top: var(--s-3); }
 .sub { font-size: var(--fs-sm); color: var(--c-grey-600); margin: 4px 0 var(--s-3); }

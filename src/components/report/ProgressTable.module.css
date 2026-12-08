@@ -1,4 +1,4 @@
-.table { border-top: 2px solid var(--c-navy); }
+.table { background: var(--c-paper); border-top: 6px solid var(--c-navy); padding: 0 var(--s-3); }
 .headRow { display: none; }
 .row { display: grid; grid-template-columns: 1fr; gap: var(--s-2); padding: var(--s-4) 0; border-bottom: var(--rule-light); }
 .obj { color: var(--c-navy); font-size: var(--fs-lg); font-weight: 900; letter-spacing: -0.01em; line-height: 1.15; }

@@ -1,11 +1,12 @@
 .goals { border-top: 2px solid var(--c-navy); }
-.goals li:nth-child(odd) { background: var(--c-navy-tint); }
+.goals { display: grid; gap: 3px; }
+.goals li { background: var(--c-paper); }
 .goals li { padding-left: var(--s-3) !important; padding-right: var(--s-3) !important; }
 .goals li { display: grid; grid-template-columns: 64px 1fr; align-items: start; padding: var(--s-4) 0; border-bottom: var(--rule-light); }
 .goalNum { font-size: var(--fs-3xl); font-weight: 900; color: var(--c-accent); line-height: 0.9; letter-spacing: -0.04em; }
 .goalText { font-size: clamp(24px, 5.5vw, var(--fs-2xl)); font-weight: 900; letter-spacing: -0.025em; line-height: 1.08; max-width: 24ch; }
 @media (min-width: 900px) { .goals li { grid-template-columns: 3fr 9fr; } .goalNum { font-size: var(--fs-4xl); } }
-.team { border-top: var(--rule); columns: 1; column-gap: var(--gutter); }
+.team { background: var(--c-paper); padding: 0 var(--s-3); border-top: 6px solid var(--c-navy); columns: 1; column-gap: var(--gutter); }
 .team li { display: flex; gap: var(--s-3); align-items: baseline; padding: 12px 0; border-bottom: var(--rule-light); font-size: var(--fs-lg); font-weight: 700; break-inside: avoid; }
 .teamNum { font-size: var(--fs-xs); color: var(--c-accent); font-weight: 700; }
 @media (min-width: 700px) { .team { columns: 2; } }
@@ -21,3 +22,8 @@
 .legs { position: relative; height: 24px; margin-top: var(--s-2); }
 .legs span { position: absolute; transform: translateX(-50%); font-size: var(--fs-xs); color: var(--c-grey-600); font-weight: 500; }
 .legs span::after { content: ' mi'; }
+
+:global(.band) .roadMiles, :global(.band) .legs span { color: rgba(255,255,255,0.65); }
+:global(.band) .lineFill { background: var(--c-paper); }
+:global(.band) .stop { background: var(--c-navy); border-color: var(--c-paper); }
+:global(.band) .stopEnd { background: var(--c-accent); border-color: var(--c-accent); }
