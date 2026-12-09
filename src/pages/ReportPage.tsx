@@ -10,13 +10,14 @@ import { CountUp } from '../components/ui/CountUp';
 import { Page, Reveal } from '../components/ui/Reveal';
 import { SectionHeader } from '../components/ui/SectionHeader';
 import { usePlayer } from '../context/PlayerContext';
-import { PITCH_COLORS } from '../lib/theme';
+import { isDarkPitchColor, pitchColors } from '../lib/theme';
 import s from './pages.module.css';
 import r from './ReportPage.module.css';
 
 export default function ReportPage() {
   const player = usePlayer();
   const rep = player.report;
+  const PITCH_COLORS = pitchColors(player);
   let n = 0;
   const num = () => String(++n).padStart(2, '0');
 
@@ -47,7 +48,7 @@ export default function ReportPage() {
               <dt>Arsenal</dt>
               <dd className={r.arsenal}>
                 {rep.summary.arsenal.map((p) => (
-                  <span key={p} className={r.pitchChip} style={{ borderColor: PITCH_COLORS[p] === 'var(--c-navy)' || PITCH_COLORS[p] === 'var(--c-ink)' ? 'var(--c-paper)' : PITCH_COLORS[p] }}>{p}</span>
+                  <span key={p} className={r.pitchChip} style={{ borderColor: isDarkPitchColor(PITCH_COLORS[p]) ? 'var(--c-paper)' : PITCH_COLORS[p] }}>{p}</span>
                 ))}
               </dd>
             </div>

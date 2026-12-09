@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { fmt } from '../../lib/dates';
-import { PITCH_COLORS } from '../../lib/theme';
+import { usePlayer } from '../../context/PlayerContext';
+import { pitchColors } from '../../lib/theme';
 import type { BullpenPlan } from '../../types/player';
 import s from './BullpenCard.module.css';
 
@@ -13,6 +14,7 @@ interface Props {
 
 export function PitchMixBar({ plan }: { plan: BullpenPlan }) {
   const reduce = useReducedMotion();
+  const PITCH_COLORS = pitchColors(usePlayer());
   const numeric = plan.mix.filter((m): m is { pitch: string; count: number } => typeof m.count === 'number');
   if (numeric.length !== plan.mix.length) {
     return (

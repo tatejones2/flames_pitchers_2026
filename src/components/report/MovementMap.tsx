@@ -1,6 +1,7 @@
 import { motion, useInView, useReducedMotion } from 'framer-motion';
 import { useRef } from 'react';
-import { PITCH_COLORS } from '../../lib/theme';
+import { usePlayer } from '../../context/PlayerContext';
+import { pitchColors } from '../../lib/theme';
 import type { ArsenalPitch } from '../../types/player';
 import s from './Report.module.css';
 
@@ -9,6 +10,7 @@ export function MovementMap({ pitches }: { pitches: ArsenalPitch[] }) {
   const ref = useRef<SVGSVGElement>(null);
   const inView = useInView(ref, { once: true, margin: '-60px' });
   const reduce = useReducedMotion();
+  const PITCH_COLORS = pitchColors(usePlayer());
   const S = 400;
   const pad = 36;
   const R = 25;

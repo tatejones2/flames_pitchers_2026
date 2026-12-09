@@ -1,4 +1,5 @@
-import { PITCH_COLORS } from '../../lib/theme';
+import { usePlayer } from '../../context/PlayerContext';
+import { pitchColors } from '../../lib/theme';
 import type { ArsenalPitch } from '../../types/player';
 import { CountUp } from '../ui/CountUp';
 import s from './Report.module.css';
@@ -6,6 +7,7 @@ import s from './Report.module.css';
 const signed = (n: number) => `${n > 0 ? '+' : n < 0 ? '−' : ''}${Math.abs(n)}″`;
 
 export function PitchCard({ pitch }: { pitch: ArsenalPitch }) {
+  const PITCH_COLORS = pitchColors(usePlayer());
   return (
     <article className={s.pitch} style={{ borderTopColor: PITCH_COLORS[pitch.code] }}>
       <div className={s.pitchHead}>
